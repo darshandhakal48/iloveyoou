@@ -1,0 +1,6 @@
+{
+  "name": "LOVE_LETTER.too",
+  "description": "A 9:16 interactive multilingual portrait showcase written in 7,000 declarations of love across 52+ languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
