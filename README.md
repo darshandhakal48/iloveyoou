@@ -22,15 +22,15 @@ An interactive portrait mosaic woven from readable declarations of love across 5
 npm install
 ```
 
-### Add Your Portrait Assets
+### Portrait Assets
 
-Personal portrait images are intentionally excluded from this repository (`.gitignore` ignores `public/assets/aistudio/`).
-
-To run the showcase locally with your own portrait, place your images at the paths referenced in `lib/data/regions.ts` and `src/lib/portraitSampler.ts`, or update those constants to point to your own files in `public/`:
+The portrait images live in `public/assets/aistudio/` and are referenced in `lib/data/regions.ts` and `src/lib/portraitSampler.ts`:
 
 - `public/assets/aistudio/1000155296_88a45455.png` — primary RGBA cutout portrait
 - `public/assets/aistudio/1000155296__1__b4699f75.png` — full cutout portrait
-- `public/assets/aistudio/image_a499ec57.png` — optional fallback raw portrait
+- `public/assets/aistudio/image_a499ec57.png` — fallback raw portrait
+
+To customize the showcase with your own portrait, replace those files or update the constants in `lib/data/regions.ts` and `src/lib/portraitSampler.ts`.
 
 ### Run Locally
 
